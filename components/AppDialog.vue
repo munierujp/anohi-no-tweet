@@ -4,9 +4,9 @@ const props = defineProps<{
   modelValue: boolean
   title?: string
 }>()
-// eslint-disable-next-line func-call-spacing
+
 const emit = defineEmits<{
-  (e: 'update:modelValue', value: boolean): void
+  (e: 'update:modelValue', isOpen: boolean): void
 }>()
 const showDialog = computed<boolean>({
   get () {

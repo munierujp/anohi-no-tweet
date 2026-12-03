@@ -25,7 +25,9 @@ export const createUrl = ({
   }
 
   if (excludeKeyword) {
-    excludeKeyword.split(/\s+/).forEach(word => queries.push(`-${word}`))
+    for (const word of excludeKeyword.split(/\s+/)) {
+      queries.push(`-${word}`)
+    }
   }
 
   if (user) {
