@@ -45,6 +45,7 @@ const config = {
 type Config = typeof config
 
 declare module '@nuxt/schema' {
+  // eslint-disable-next-line @typescript-eslint/no-empty-object-type -- Nuxtのモジュール拡張にはinterfaceが必要。
   interface AppConfigInput extends Config {}
 }
 

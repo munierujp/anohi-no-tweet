@@ -83,12 +83,12 @@ describe('createUrl', () => {
       expected
     }) => {
       const actual = createUrl({
-      user,
-      startDate,
-      endDate,
-      keyword,
-      excludeKeyword,
-      includesRetweets
+        user,
+        startDate,
+        endDate,
+        keyword,
+        excludeKeyword,
+        includesRetweets
       })
       expect(actual).toBe(expected)
     })

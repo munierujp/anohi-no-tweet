@@ -2,7 +2,7 @@ import {
   APP_DESCRIPTION,
   APP_NAME,
   APP_NAME_SHORT
-} from "./constants"
+} from './constants'
 
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
@@ -80,7 +80,7 @@ export default defineNuxtConfig({
     '~/assets/main.scss'
   ],
   modules: [
-    '@nuxtjs/eslint-module',
+    '@nuxt/eslint',
     '@vite-pwa/nuxt',
     '@pinia/nuxt',
     '@pinia-plugin-persistedstate/nuxt',
