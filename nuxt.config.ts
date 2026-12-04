@@ -5,7 +5,10 @@ import {
 } from './constants'
 
 // https://nuxt.com/docs/api/configuration/nuxt-config
+const isDeployPreview = process.env.CONTEXT === 'deploy-preview'
+
 export default defineNuxtConfig({
+  compatibilityDate: '2024-04-03',
   app: {
     head: {
       title: APP_NAME,
@@ -76,6 +79,7 @@ export default defineNuxtConfig({
     }
   },
   css: [
+    'element-plus/dist/index.css',
     'element-plus/theme-chalk/dark/css-vars.css',
     '~/assets/main.scss'
   ],
@@ -83,10 +87,13 @@ export default defineNuxtConfig({
     '@nuxt/eslint',
     '@vite-pwa/nuxt',
     '@pinia/nuxt',
-    '@pinia-plugin-persistedstate/nuxt',
+    'pinia-plugin-persistedstate/nuxt',
     '@element-plus/nuxt',
-    'nuxt-icon'
+    '@nuxt/icon'
   ],
+  elementPlus: {
+    importStyle: false
+  },
   typescript: {
     strict: true
   },
@@ -95,7 +102,12 @@ export default defineNuxtConfig({
       'process.env.DEBUG': false
     }
   },
+  nitro: {
+    // Serve the replacement worker at the same URL as the old preview worker.
+    publicAssets: isDeployPreview ? [{ dir: 'deploy-preview' }] : []
+  },
   pwa: {
+    disable: isDeployPreview,
     manifest: {
       name: APP_NAME,
       short_name: APP_NAME_SHORT,
@@ -117,7 +129,7 @@ export default defineNuxtConfig({
       display: 'standalone'
     }
   },
-  piniaPersistedstate: {
+  piniaPluginPersistedstate: {
     storage: 'localStorage'
   }
 })

@@ -12,34 +12,37 @@
     "lint:js": "eslint .",
     "postinstall": "nuxt prepare",
     "preview": "nuxt preview",
-    "test": "nuxt test"
+    "test": "vitest run"
   },
   "engines": {
     "node": "22.23.5"
   },
   "devDependencies": {
-    "@element-plus/nuxt": "1.0.7",
+    "@element-plus/nuxt": "1.2.0",
+    "@iconify-json/fa6-brands": "1.2.6",
+    "@iconify-json/mdi": "1.2.3",
     "@markuplint/vue-parser": "4.6.19",
     "@markuplint/vue-spec": "4.5.19",
     "@mdi/font": "7.4.47",
     "@munierujp/eslint-config": "33.0.0",
     "@nuxt/eslint": "1.17.0",
-    "@nuxt/test-utils": "3.6.5",
-    "@pinia-plugin-persistedstate/nuxt": "1.1.2",
-    "@pinia/nuxt": "0.4.11",
+    "@nuxt/icon": "2.6.3",
+    "@pinia/nuxt": "0.11.3",
     "@tsconfig/bases": "1.0.30",
-    "@types/node": "20.19.9",
-    "@vite-pwa/nuxt": "0.10.8",
+    "@types/node": "22.20.7",
+    "@vite-pwa/nuxt": "2.0.4",
     "date-fns": "4.1.0",
+    "element-plus": "2.14.9",
     "eslint": "10.16.0",
     "jiti": "2.7.0",
     "markuplint": "4.12.0",
     "npm-run-all2": "7.0.2",
-    "nuxt": "3.11.2",
-    "nuxt-icon": "0.6.10",
-    "pinia": "2.3.1",
+    "nuxt": "4.7.0",
+    "pinia": "3.0.4",
+    "pinia-plugin-persistedstate": "4.7.1",
     "sass": "1.87.0",
     "typescript": "5.4.5",
-    "vitest": "0.33.0"
+    "vitest": "5.1.2",
+    "vue": "3.5.46"
   }
 }
