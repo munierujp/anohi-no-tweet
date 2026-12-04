@@ -77,6 +77,7 @@ export default defineNuxtConfig({
     }
   },
   css: [
+    'element-plus/dist/index.css',
     'element-plus/theme-chalk/dark/css-vars.css',
     '~/assets/main.scss'
   ],
@@ -88,6 +89,9 @@ export default defineNuxtConfig({
     '@element-plus/nuxt',
     '@nuxt/icon'
   ],
+  elementPlus: {
+    importStyle: false
+  },
   typescript: {
     strict: true
   },
