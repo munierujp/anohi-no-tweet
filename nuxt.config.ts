@@ -6,6 +6,7 @@ import {
 
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
+  compatibilityDate: '2024-04-03',
   app: {
     head: {
       title: APP_NAME,
@@ -83,9 +84,9 @@ export default defineNuxtConfig({
     '@nuxt/eslint',
     '@vite-pwa/nuxt',
     '@pinia/nuxt',
-    '@pinia-plugin-persistedstate/nuxt',
+    'pinia-plugin-persistedstate/nuxt',
     '@element-plus/nuxt',
-    'nuxt-icon'
+    '@nuxt/icon'
   ],
   typescript: {
     strict: true
@@ -117,7 +118,7 @@ export default defineNuxtConfig({
       display: 'standalone'
     }
   },
-  piniaPersistedstate: {
+  piniaPluginPersistedstate: {
     storage: 'localStorage'
   }
 })

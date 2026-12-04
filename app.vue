@@ -3,7 +3,7 @@ import ja from 'element-plus/es/locale/lang/ja'
 </script>
 
 <template>
-  <VitePwaManifest />
+  <NuxtPwaManifest />
   <el-config-provider :locale="ja">
     <el-container direction="vertical">
       <AppHeader />
