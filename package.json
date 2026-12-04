@@ -25,7 +25,7 @@
     "@munierujp/eslint-config": "33.0.0",
     "@nuxt/eslint": "1.17.0",
     "@nuxt/test-utils": "3.6.5",
-    "@pinia-plugin-persistedstate/nuxt": "1.1.2",
+    "@pinia-plugin-persistedstate/nuxt": "1.2.1",
     "@pinia/nuxt": "0.4.11",
     "@tsconfig/bases": "1.0.30",
     "@types/node": "20.19.9",
