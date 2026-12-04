@@ -1,3 +1,10 @@
+[build]
+  command = "npm run generate"
+  publish = ".output/public"
+
+[build.environment]
+  NITRO_PRESET = "static"
+
 # https://vite-pwa-org.netlify.app/deployment/netlify.html
 [[redirects]]
   from = "/*"
