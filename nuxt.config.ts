@@ -5,6 +5,8 @@ import {
 } from './constants'
 
 // https://nuxt.com/docs/api/configuration/nuxt-config
+const isDeployPreview = process.env.CONTEXT === 'deploy-preview'
+
 export default defineNuxtConfig({
   compatibilityDate: '2024-04-03',
   app: {
@@ -100,7 +102,12 @@ export default defineNuxtConfig({
       'process.env.DEBUG': false
     }
   },
+  nitro: {
+    // Serve the replacement worker at the same URL as the old preview worker.
+    publicAssets: isDeployPreview ? [{ dir: 'deploy-preview' }] : []
+  },
   pwa: {
+    disable: isDeployPreview,
     manifest: {
       name: APP_NAME,
       short_name: APP_NAME_SHORT,
