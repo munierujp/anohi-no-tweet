@@ -18,7 +18,7 @@
     "typecheck": "tsc -p tsconfig.tools.json"
   },
   "engines": {
-    "node": "22.23.5"
+    "node": "26.6.0"
   },
   "devDependencies": {
     "@element-plus/nuxt": "1.2.0",
@@ -32,7 +32,7 @@
     "@nuxt/icon": "2.6.3",
     "@pinia/nuxt": "0.11.3",
     "@tsconfig/bases": "1.0.30",
-    "@types/node": "22.20.7",
+    "@types/node": "26.6.11",
     "@vite-pwa/nuxt": "2.0.4",
     "date-fns": "4.1.0",
     "element-plus": "2.14.9",
