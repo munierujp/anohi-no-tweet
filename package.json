@@ -4,6 +4,7 @@
   "description": "X（旧Twitter）のポスト（ツイート）を指定した条件で検索するためのウェブアプリ",
   "private": true,
   "scripts": {
+    "lint:secrets": "bash -o pipefail -c 'git ls-files -z --cached --deduplicate | xargs -0 secretlint --no-glob --no-gitignore --'",
     "build": "nuxt build",
     "dev": "nuxt dev",
     "generate": "nuxt generate",
@@ -42,6 +43,7 @@
     "pinia": "3.0.4",
     "pinia-plugin-persistedstate": "4.7.1",
     "sass": "1.87.0",
+    "secretlint": "14.1.0",
     "typescript": "5.9.3",
     "vitest": "5.1.2",
     "vue": "3.5.46"
