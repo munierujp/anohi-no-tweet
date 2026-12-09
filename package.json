@@ -12,7 +12,8 @@
     "lint:js": "eslint .",
     "postinstall": "nuxt prepare",
     "preview": "nuxt preview",
-    "test": "vitest run"
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.tools.json"
   },
   "engines": {
     "node": "22.23.5"
@@ -41,7 +42,7 @@
     "pinia": "3.0.4",
     "pinia-plugin-persistedstate": "4.7.1",
     "sass": "1.87.0",
-    "typescript": "5.4.5",
+    "typescript": "5.9.3",
     "vitest": "5.1.2",
     "vue": "3.5.46"
   }
