@@ -1,0 +1,17 @@
+{
+  "path": "package-lock.json",
+  "type": "npm",
+  "allowedHosts": [
+    "npm"
+  ],
+  "validateHttps": true,
+  "emptyHostname": false,
+  "validateIntegrityStrict": true,
+  "validatePackageNames": true,
+  "allowedPackageNameAliases": [
+    "string-width-cjs:string-width",
+    "strip-ansi-cjs:strip-ansi",
+    "wrap-ansi-cjs:wrap-ansi",
+    "@popperjs/core:@sxzz/popperjs-es"
+  ]
+}
