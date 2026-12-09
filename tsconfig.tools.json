@@ -1,0 +1,16 @@
+{
+  "extends": [
+    "@tsconfig/bases/strictest",
+    "@tsconfig/bases/node22",
+    "@tsconfig/bases/node-ts"
+  ],
+  "compilerOptions": {
+    "module": "preserve",
+    "moduleResolution": "bundler",
+    "noEmit": true
+  },
+  "include": [
+    "eslint.config.ts",
+    "markuplint.config.ts"
+  ]
+}
