@@ -24,7 +24,7 @@
     "@element-plus/nuxt": "1.2.0",
     "@iconify-json/fa6-brands": "1.2.6",
     "@iconify-json/mdi": "1.2.3",
-    "@markuplint/vue-parser": "4.6.19",
+    "@markuplint/vue-parser": "4.6.23",
     "@markuplint/vue-spec": "4.5.19",
     "@mdi/font": "7.4.47",
     "@munierujp/eslint-config": "33.0.0",
