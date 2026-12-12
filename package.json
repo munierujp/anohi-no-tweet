@@ -29,7 +29,7 @@
     "@mdi/font": "7.4.47",
     "@munierujp/eslint-config": "33.0.0",
     "@nuxt/eslint": "1.17.0",
-    "@nuxt/icon": "2.6.3",
+    "@nuxt/icon": "2.6.5",
     "@pinia/nuxt": "0.11.3",
     "@tsconfig/bases": "1.0.30",
     "@types/node": "26.6.11",
