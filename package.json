@@ -33,7 +33,7 @@
     "@pinia/nuxt": "0.11.3",
     "@tsconfig/bases": "1.0.30",
     "@types/node": "26.6.11",
-    "@vite-pwa/nuxt": "2.0.4",
+    "@vite-pwa/nuxt": "2.0.5",
     "date-fns": "4.4.0",
     "element-plus": "2.14.9",
     "eslint": "10.16.0",
