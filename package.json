@@ -32,7 +32,7 @@
     "@nuxt/icon": "2.6.5",
     "@pinia/nuxt": "0.11.3",
     "@tsconfig/bases": "1.0.30",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@vite-pwa/nuxt": "2.0.5",
     "date-fns": "4.4.0",
     "element-plus": "2.14.9",
