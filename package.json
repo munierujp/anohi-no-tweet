@@ -41,7 +41,7 @@
     "lockfile-lint": "5.1.1",
     "markuplint": "4.12.0",
     "npm-run-all2": "7.0.2",
-    "nuxt": "4.7.0",
+    "nuxt": "4.7.1",
     "pinia": "3.0.4",
     "pinia-plugin-persistedstate": "4.7.1",
     "sass": "1.109.0",
