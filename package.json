@@ -56,7 +56,7 @@
     "element-plus": "2.14.10",
     "eslint": "10.17.0",
     "jiti": "2.7.0",
-    "lockfile-lint": "5.1.1",
+    "lockfile-lint": "5.1.2",
     "markuplint": "4.12.0",
     "npm-run-all2": "9.1.0",
     "nuxt": "4.7.0",
