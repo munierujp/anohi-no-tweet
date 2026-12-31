@@ -62,7 +62,7 @@
     "nuxt": "4.7.0",
     "pinia": "3.0.4",
     "pinia-plugin-persistedstate": "4.7.1",
-    "sass": "1.109.0",
+    "sass": "2.3.0",
     "secretlint": "14.1.0",
     "typescript": "6.0.3",
     "vitest": "5.1.2",
